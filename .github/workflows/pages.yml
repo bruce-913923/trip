@@ -26,6 +26,26 @@ jobs:
         uses: actions/checkout@v6
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Render the exact official leaflet supplied for the Alishan itinerary.
+      # The annotation coordinates match page 2's left half at 1024 x 716.
+      - name: Render official Alishan leaflet map
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v pdftoppm >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq poppler-utils
+          fi
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          curl --fail --location --retry 2 --connect-timeout 15 --max-time 60 \
+            'https://recreation.forest.gov.tw/Files/Forest/RA/DM/0500001/0500001_DM.pdf' \
+            --output "$tmp/official.pdf"
+          pdftoppm -f 2 -l 2 -scale-to-x 2048 -scale-to-y 716 -x 0 -y 0 -W 1024 -H 716 -singlefile -png "$tmp/official.pdf" "$tmp/official-map"
+          test -s "$tmp/official-map.png"
+          mkdir -p chiayi-alishan-4d3n/assets
+          cp "$tmp/official-map.png" chiayi-alishan-4d3n/assets/official-map.png
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
