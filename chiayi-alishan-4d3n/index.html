@@ -90,6 +90,10 @@ img{max-width:100%}
 .tag{display:inline-flex;align-items:center;font-size:.78rem;font-weight:700;border-radius:7px;padding:4px 9px;background:#f0e8da;color:#806333;text-decoration:none;line-height:1.4}
 a.tag{background:#e7e9df;color:var(--deep);border:1px solid #d5dbcf}
 a.tag:hover{background:var(--deep);color:#fff}
+.nearby{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:#fcfcf7;padding:13px 14px}
+.nearby>b{display:block;font-size:.95rem;color:var(--ink)}
+.nearby p{margin:3px 0 10px}
+.gmap{display:block;width:100%;aspect-ratio:4/3;border:0;border-radius:10px;background:#e7ece1}
 .leg{display:grid;grid-template-columns:104px 1fr;gap:0 18px}
 .leg-line{grid-column:2;display:flex;align-items:flex-start;gap:9px;border-left:2px dashed #b9c6b5;margin-left:10px;padding:9px 0 9px 15px;font-size:.86rem;color:#315c48}
 .leg.drive .leg-line{border-left-style:solid;border-left-color:#cdbf9f;color:#6b5a36}
@@ -237,7 +241,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress i{transition:none}}
 @media print{
   body{background:#fff}
-  .nav,.top,.reset,.go,.picker-opts,.map-fit{display:none}
+  .nav,.top,.reset,.go,.picker-opts,.map-fit,.gmap{display:none}
   .hero-art{display:none}
   .hero{min-height:0;display:block}
   .hero-copy{color:var(--ink);background:#fff;padding:10px}
@@ -321,7 +325,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-time">19:00–19:25</div>
     <div class="stop-body">
       <h4>中埔：晚餐、採買</h4>
-      <p>山上買不到東西，這裡要把明天的早餐、午餐和水一次買齊。</p>
+      <p>明天的早餐、午餐和水先在這裡買好。民宿附近還有一間 24 小時的 7-ELEVEN，漏買的可以到那裡補。</p>
     </div>
   </li>
   <li class="leg drive"><div class="leg-line"><span class="leg-ico" aria-hidden="true">🚗</span><span class="leg-text"><b>開車約 75 分・山路</b></span></div></li>
@@ -333,6 +337,13 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
       <div class="shots">
         <figure class="shot"><a href="https://www.ali-nsa.net/image/2662/1024x768" target="_blank" rel="noopener noreferrer"><img src="https://www.ali-nsa.net/image/2662/1024x768" alt="石棹茶園與山城" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>石棹茶園與山城｜<a href="https://www.ali-nsa.net/zh-tw/attractions/detail/252" target="_blank" rel="noopener noreferrer">阿里山國家風景區管理處</a></figcaption></figure>
         <figure class="shot"><a href="https://www.ali-nsa.net/image/2666/1024x768" target="_blank" rel="noopener noreferrer"><img src="https://www.ali-nsa.net/image/2666/1024x768" alt="石棹山林景色" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>石棹山林景色｜<a href="https://www.ali-nsa.net/zh-tw/attractions/detail/252" target="_blank" rel="noopener noreferrer">阿里山國家風景區管理處</a></figcaption></figure>
+      </div>
+      <div class="nearby">
+        <b>民宿附近買東西</b>
+        <p>7-ELEVEN 石棹門市：24 小時營業，有停車場、廁所、ATM 和座位區。石棹 22 之 27 號・<a href="tel:052562736">(05)256-2736</a></p>
+        <p>地圖上附近還有萊爾富（竹崎嘉棹店）和荃成便利商店。</p>
+        <iframe class="gmap" title="山明秀民宿附近的超商地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97&ll=23.472757,120.697062&z=16&hl=zh-TW&output=embed"></iframe>
+        <div class="tags"><a class="tag" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B9&destination=7-ELEVEN%20%E7%9F%B3%E6%A3%B9%E9%96%80%E5%B8%82&travelmode=walking" target="_blank" rel="noopener noreferrer">🏪 從民宿走到 7-ELEVEN ↗</a><a class="tag" href="https://www.google.com/maps/search/%E8%B6%85%E5%95%86%20%E9%A4%90%E5%BB%B3/@23.472757,120.697062,16z" target="_blank" rel="noopener noreferrer">附近的超商與餐廳 ↗</a></div>
       </div>
       <div class="tags"><a class="tag" href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B914-2%E8%99%9F" target="_blank" rel="noopener noreferrer">📍 地圖・現場照片</a></div>
     </div>
@@ -452,6 +463,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-body">
       <h4><span class="pin am" title="園區地圖上的 2 號">2</span>小笠原山觀景台</h4>
       <p>360 度展望的觀景台，周圍有紅榨槭，是今天賞楓的第一站。</p>
+      <div class="shots">
+        <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%AC%A0%E5%8E%9F%E5%B1%B1%E8%A7%80%E6%99%AF%E5%8F%B0_Mt_Ogasawara_Viewing_Platform_-_panoramio.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E5%B1%B1%E8%A7%80%E6%99%AF%E5%8F%B0_Mt_Ogasawara_Viewing_Platform_-_panoramio.jpg/960px-%E5%B0%8F%E7%AC%A0%E5%8E%9F%E5%B1%B1%E8%A7%80%E6%99%AF%E5%8F%B0_Mt_Ogasawara_Viewing_Platform_-_panoramio.jpg" alt="小笠原山觀景台" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>小笠原山觀景台｜<a href="https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%AC%A0%E5%8E%9F%E5%B1%B1%E8%A7%80%E6%99%AF%E5%8F%B0_Mt_Ogasawara_Viewing_Platform_-_panoramio.jpg" target="_blank" rel="noopener noreferrer">lienyuan lee・CC BY 3.0</a></figcaption></figure>
+        <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%A7%80%E6%99%AF%E5%8F%B0_Ogasawara_Viewing_Platform_-_panoramio.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%A7%80%E6%99%AF%E5%8F%B0_Ogasawara_Viewing_Platform_-_panoramio.jpg/960px-%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%A7%80%E6%99%AF%E5%8F%B0_Ogasawara_Viewing_Platform_-_panoramio.jpg" alt="通往觀景台的棧道" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>通往觀景台的棧道｜<a href="https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%A7%80%E6%99%AF%E5%8F%B0_Ogasawara_Viewing_Platform_-_panoramio.jpg" target="_blank" rel="noopener noreferrer">lienyuan lee・CC BY 3.0</a></figcaption></figure>
+      </div>
       <div class="tags"><span class="tag">停留 35 分</span><a class="tag" href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%AC%A0%E5%8E%9F%E5%B1%B1%E8%A7%80%E6%99%AF%E5%8F%B0" target="_blank" rel="noopener noreferrer">📍 地圖・現場照片</a><a class="tag" href="https://www.forest.gov.tw/0010156/0010156" target="_blank" rel="noopener noreferrer">📷 即時影像</a></div>
     </div>
   </li>
@@ -461,6 +476,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-body">
       <h4><span class="pin am" title="園區地圖上的 3 號">3</span>高山植物園</h4>
       <p>在園內開放區域隨意走走賞楓，不用走完全園。</p>
+      <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92_Alishan_Alpine_Botanical_Garden_-_panoramio.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92_Alishan_Alpine_Botanical_Garden_-_panoramio.jpg/960px-%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92_Alishan_Alpine_Botanical_Garden_-_panoramio.jpg" alt="阿里山高山植物園" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>阿里山高山植物園｜<a href="https://commons.wikimedia.org/wiki/File:%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92_Alishan_Alpine_Botanical_Garden_-_panoramio.jpg" target="_blank" rel="noopener noreferrer">lienyuan lee・CC BY 3.0</a></figcaption></figure>
       <div class="tags"><span class="tag">停留 25 分</span><a class="tag" href="https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92" target="_blank" rel="noopener noreferrer">📍 地圖・現場照片</a></div>
     </div>
   </li>
@@ -483,6 +499,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-body">
       <h4><span class="pin am" title="園區地圖上的 6 號">6</span>沼平公園</h4>
       <p>在森林裡休息一下，這裡也是賞楓點。</p>
+      <div class="shots">
+        <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:Zhaoping_park_%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Zhaoping_park_%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_-_panoramio.jpg/960px-Zhaoping_park_%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_-_panoramio.jpg" alt="沼平公園" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>沼平公園｜<a href="https://commons.wikimedia.org/wiki/File:Zhaoping_park_%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener noreferrer">lienyuan lee・CC BY 3.0</a></figcaption></figure>
+        <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_Zhaoping_Park_-_panoramio.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_Zhaoping_Park_-_panoramio.jpg/960px-%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_Zhaoping_Park_-_panoramio.jpg" alt="沼平公園步道" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>沼平公園步道｜<a href="https://commons.wikimedia.org/wiki/File:%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92_Zhaoping_Park_-_panoramio.jpg" target="_blank" rel="noopener noreferrer">lienyuan lee・CC BY 3.0</a></figcaption></figure>
+      </div>
       <div class="tags"><span class="tag">停留 20 分</span><a class="tag" href="https://www.google.com/maps/search/?api=1&query=%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92%20%E9%98%BF%E9%87%8C%E5%B1%B1" target="_blank" rel="noopener noreferrer">📍 地圖・現場照片</a></div>
     </div>
   </li>
@@ -516,6 +536,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-body">
       <h4><span class="pin pm" title="園區地圖上的 2 號">2</span>受鎮宮</h4>
       <p>阿里山上最大的廟，離服務區很近。</p>
+      <figure class="shot"><a href="https://commons.wikimedia.org/wiki/File:Shouzhen_Temple_01.jpg" target="_blank" rel="noopener noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Shouzhen_Temple_01.jpg/960px-Shouzhen_Temple_01.jpg" alt="阿里山受鎮宮" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>阿里山受鎮宮｜<a href="https://commons.wikimedia.org/wiki/File:Shouzhen_Temple_01.jpg" target="_blank" rel="noopener noreferrer">Bernard Gagnon・CC BY-SA 3.0</a></figcaption></figure>
       <div class="tags"><a class="tag" href="https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%87%8C%E5%B1%B1%E5%8F%97%E9%8E%AE%E5%AE%AE" target="_blank" rel="noopener noreferrer">📍 地圖・現場照片</a></div>
     </div>
   </li>
@@ -662,7 +683,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-time">06:45–07:15</div>
     <div class="stop-body">
       <h4>早餐、退房</h4>
-      <p>民宿不供早餐，吃前一晚買好的。今天行李全部上車，晚上住嘉義市區。</p>
+      <p>民宿不供早餐，吃前一晚買好的，或到附近的 7-ELEVEN 買。今天行李全部上車，晚上住嘉義市區。</p>
     </div>
   </li>
   <li class="leg drive"><div class="leg-line"><span class="leg-ico" aria-hidden="true">🚗</span><span class="leg-text"><b>開車約 70 分・往山上</b></span><a class="go" href="https://www.google.com/maps/dir/?api=1&origin=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B9&destination=%E9%98%BF%E9%87%8C%E5%B1%B1%E9%9D%92%E5%B9%B4%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83&travelmode=driving" target="_blank" rel="noopener noreferrer">導航 ↗</a></div></li>
@@ -893,8 +914,8 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
       <div class="dates">12/23–12/25・兩晚</div>
       <h3>山明秀民宿</h3>
       <p>嘉義縣竹崎鄉中和村石棹 14-2 號</p>
-      <p>不供早餐，早餐要前一晚先買好。</p>
-      <div class="route"><a href="tel:0903128605">電話 0903-128605</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B914-2%E8%99%9F" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>
+      <p>不供早餐。附近有 24 小時的 7-ELEVEN 石棹門市可以買。</p>
+      <div class="route"><a href="tel:0903128605">電話 0903-128605</a><a href="https://www.google.com/maps/dir/?api=1&origin=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B9&destination=7-ELEVEN%20%E7%9F%B3%E6%A3%B9%E9%96%80%E5%B8%82&travelmode=walking" target="_blank" rel="noopener noreferrer">附近超商 ↗</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%98%8E%E7%A7%80%E6%B0%91%E5%AE%BF%20%E5%98%89%E7%BE%A9%E7%9F%B3%E6%A3%B914-2%E8%99%9F" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>
     </div>
     <div class="hotel">
       <div class="dates">12/25–12/26・一晚</div>
