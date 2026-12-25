@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>嘉義阿里山山林慢旅｜四天三夜 2026.12.23–26</title>
-<meta name="description" content="高雄出發，自駕嘉義阿里山四天三夜。祝山日出、冬季楓紅、森林鐵道、阿里山公路緋寒櫻、二萬平、十字路、奮起湖河津櫻、鄒族文化、傷心山與二延平夕陽、故宮南院。">
+<title>嘉義阿里山山林慢旅｜五天四夜 2026.12.23–27</title>
+<meta name="description" content="高雄出發，自駕嘉義阿里山五天四夜。祝山日出、冬季楓紅、森林鐵道、阿里山公路緋寒櫻、二萬平、十字路、奮起湖河津櫻、鄒族文化、傷心山與二延平夕陽、故宮南院。">
 <style>
 :root{--ink:#19372e;--muted:#5e6b62;--paper:#f6f2e8;--white:#fffdf7;--line:#deded1;--gold:#b89561;--deep:#1f3c32;--pale:#e8eee4;--am:#c46424;--pm:#345f9c;--brown:#8b7048}
 *{box-sizing:border-box}
@@ -50,6 +50,11 @@ img{max-width:100%}
 .daycard h3{font-size:1rem;line-height:1.45;margin:4px 0 6px}
 .daycard p{color:var(--muted);font-size:.84rem;margin:0;line-height:1.55}
 .dc-stay{display:block;margin-top:8px;font-size:.78rem;color:var(--muted)}
+.daycard.return{grid-column:1/-1;background:var(--pale)}
+.daycard.return div{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+.daycard.return h3{margin:0}
+#dereve{grid-column:1/-1;border-left:4px solid var(--gold)}
+@media(max-width:600px){.daycard.return div{display:block}.daycard.return h3{margin:3px 0 5px}}
 .know{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .know div{border-left:4px solid var(--gold);background:var(--pale);border-radius:8px;padding:13px 16px}
 .know b{display:block;font-size:1rem}
@@ -272,7 +277,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="kicker">CHIAYI / ALISHAN · WINTER 2026</div>
     <h1>嘉義・阿里山<br>山林慢旅</h1>
     <p>祝山日出 × 冬日楓紅<br>森林鐵道 × 嘉義風味</p>
-    <div class="date">四天三夜｜2026.12.23 — 12.26</div>
+    <div class="date">五天四夜｜2026.12.23 — 12.27</div>
     <p>2 人同行・自駕旅程</p>
   </div>
   <div class="hero-art">
@@ -288,6 +293,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
   <a href="#day02">Day 2</a>
   <a href="#day03">Day 3</a>
   <a href="#day04">Day 4</a>
+  <a href="#day05">Day 5</a>
   <a href="#prep">行前準備</a>
   <a href="#hotels">住宿</a>
 </nav>
@@ -295,18 +301,19 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
 <!-- ============ 總覽 ============ -->
 <section class="section" id="overview">
   <div class="section-kicker">TRIP OVERVIEW</div>
-  <h2>四天三夜，這趟會做什麼</h2>
+  <h2>五天四夜，這趟會做什麼</h2>
   <div class="daycards">
     <a class="daycard" href="#day01"><img src="https://www.ali-nsa.net/image/2662/1024x768" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><div><span class="dc-day">DAY 1・12/23（三）</span><h3>傍晚出發，夜宿石棹</h3><p>17:30 高雄出發，晚上住進茶園山城。</p><span class="dc-stay">🛏 山明秀民宿</span></div></a>
     <a class="daycard" href="#day02"><img src="https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0500001/%E9%98%BF%E9%87%8C%E5%B1%B1%E6%97%A5%E5%87%BA.JPG" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><div><span class="dc-day">DAY 2・12/24（四）</span><h3>日出、楓紅、巨木、夕陽</h3><p>半夜搭小火車看日出，白天在森林裡慢慢走下山。</p><span class="dc-stay">🛏 山明秀民宿</span></div></a>
     <a class="daycard" href="#day03"><img src="https://www.ali-nsa.net/image/2646/1024x768" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><div><span class="dc-day">DAY 3・12/25（五）</span><h3>山櫻與鐵道、鄒族展演、茶園夕陽</h3><p>06:45 出發，沿台 18 線賞緋寒櫻，奮起湖看河津櫻。</p><span class="dc-stay">🛏 福泰桔子商旅（嘉義市）</span></div></a>
-    <a class="daycard" href="#day04"><img src="https://www.swcoast-nsa.gov.tw/image/36478/640x480" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><div><span class="dc-day">DAY 4・12/26（六）</span><h3>故宮南院、火雞肉飯、回家</h3><p>17:00 從嘉義出發，20:00–21:00 到高雄。</p><span class="dc-stay">🏠 回家</span></div></a>
+    <a class="daycard" href="#day04"><img src="https://www.swcoast-nsa.gov.tw/image/36478/640x480" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><div><span class="dc-day">DAY 4・12/26（六）</span><h3>故宮南院、火雞肉飯、嘉義公園</h3><p>下午逛射日塔，傍晚到仁愛路入住。</p><span class="dc-stay">🛏 德爾芙快捷酒店</span></div></a>
+    <a class="daycard return" href="#day05"><div><span class="dc-day">DAY 5・12/27（日）</span><h3>嘉義市區 → 高雄</h3><p>上午退房，預計 10:30 出發，約 12:30–13:30 抵達左營。</p></div></a>
   </div>
   <div class="know">
     <div><b>12/23（三）17:30 高雄出發</b><span>自駕上山，當晚約 20:40 到民宿。</span></div>
     <div><b>12/24 要半夜起床</b><span>最早 01:45、最晚 03:15 起床。看日出的小火車班次，要到前一天 16:30 才公布。</span></div>
     <div><b>山上很冷</b><span>等日出時約 3–7°C，白天 7–18°C。帽子、手套、羽絨外套都要帶。</span></div>
-    <div><b>Day 2 走路最多</b><span>全天步行約 8–9 公里，整體是往下走。其他三天都很輕鬆。</span></div>
+    <div><b>Day 2 走路最多</b><span>全天步行約 8–9 公里，整體是往下走。</span></div>
   </div>
 </section>
 
@@ -841,16 +848,16 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
 <article class="day" id="day04">
   <header class="day-head">
     <div class="kicker">DAY 4・12/26（六）</div>
-    <h2>故宮南院、嘉義火雞肉飯、回家</h2>
-    <ul class="day-facts"><li><span>出發</span><b>08:30</b></li><li><span>步行</span><b>市區散步</b></li><li><span>回程</span><b>17:00 出發</b></li><li><span>到家</span><b>20:00–21:00</b></li></ul>
+    <h2>故宮南院、火雞肉飯與嘉義公園</h2>
+    <ul class="day-facts"><li><span>出發</span><b>08:30</b></li><li><span>步行</span><b>市區散步</b></li><li><span>預計入住</span><b>17:00</b></li><li><span>住宿</span><b>德爾芙快捷酒店</b></li></ul>
   </header>
   <div class="day-inner">
-    <p class="day-intro">最後一天留在平地：上午逛故宮南院，中午吃火雞肉飯，下午在嘉義公園走走再回高雄。</p>
+    <p class="day-intro">上午逛故宮南院，中午回市區吃火雞肉飯。下午到嘉義公園散步，傍晚入住德爾芙，晚上就近吃飯。</p>
 <ol class="stops">
   <li class="stop">
     <div class="stop-time">07:30–08:30</div>
     <div class="stop-body">
-      <h4>飯店早餐、退房</h4>
+      <h4>福泰桔子商旅早餐、退房</h4>
       <p>房價含早餐。</p>
       <p class="pk"><b>停車</b>取車前先到櫃檯拿停車券，出場時才能折抵停車費。</p>
     </div>
@@ -893,20 +900,45 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <div class="stop-time">15:20–16:30</div>
     <div class="stop-body">
       <h4>咖啡、伴手禮、自由時間</h4>
-      <p>想早點回家的話，這段可以省略。</p>
+      <p>逛完公園可以喝杯咖啡，或提早取車到飯店辦理入住。</p>
     </div>
   </li>
+  <li class="leg drive"><div class="leg-line"><span class="leg-ico" aria-hidden="true">🚗</span><span class="leg-text"><b>16:30 取車前往飯店</b><small>車程與停車預留 30 分鐘</small></span><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%98%89%E7%BE%A9%E5%85%AC%E5%9C%92%20%E5%B0%84%E6%97%A5%E5%A1%94&amp;destination=%E5%BE%B7%E7%88%BE%E8%8A%99%E5%BF%AB%E6%8D%B7%E9%85%92%E5%BA%97%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF361%E8%99%9F&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">導航 ↗</a></div></li>
   <li class="stop">
-    <div class="stop-time">16:30–17:00</div>
+    <div class="stop-time">17:00</div>
     <div class="stop-body">
-      <h4>取車、加油</h4>
+      <h4>入住德爾芙快捷酒店</h4>
+      <p>嘉義市西區仁愛路 361 號，搭電梯到 5 樓櫃檯。放好行李後，步行到仁愛路商圈吃晚餐。</p>
+      <p class="pk"><b>停車</b>館內機械車位有限。出發前先問櫃檯能否停車及費用，客滿時可查附近的收費停車場。</p>
+      <div class="tags"><a class="tag" href="#dereve">住宿資訊</a><a class="tag" href="tel:052161899">致電櫃檯</a><a class="tag" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF361%E8%99%9F%20%E9%99%84%E8%BF%91%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">附近停車場 ↗</a></div>
     </div>
   </li>
-  <li class="leg drive"><div class="leg-line"><span class="leg-ico" aria-hidden="true">🚗</span><span class="leg-text"><b>開車 2–3 小時・週六車多</b></span><a class="go" href="https://www.google.com/maps/dir/?api=1&origin=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80&destination=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80&travelmode=driving" target="_blank" rel="noopener noreferrer">導航 ↗</a></div></li>
+</ol>
+  </div>
+</article>
+
+<!-- ============ DAY 5 ============ -->
+<article class="day" id="day05">
+  <header class="day-head">
+    <div class="kicker">DAY 5・12/27（日）</div>
+    <h2>嘉義市區退房，開車回高雄</h2>
+    <ul class="day-facts"><li><span>退房期限</span><b>11:00 前</b></li><li><span>預計出發</span><b>10:30</b></li><li><span>預留車程</span><b>2–3 小時</b></li><li><span>預計抵達左營</span><b>12:30–13:30</b></li></ul>
+  </header>
+  <div class="day-inner">
+    <p class="day-intro">早上留在嘉義市區，吃完早餐再出發。以下為建議時間，可依當天路況調整。</p>
+    <ol class="stops">
   <li class="stop">
-    <div class="stop-time">20:00–21:00</div>
+    <div class="stop-time">上午</div>
     <div class="stop-body">
-      <h4>回到高雄</h4>
+      <h4>德爾芙快捷酒店退房、取車</h4>
+      <p>早餐依訂房方案安排，也可以到仁愛路附近用餐。建議 10:00 回飯店整理行李，預留半小時退房、取車。</p>
+    </div>
+  </li>
+  <li class="leg drive"><div class="leg-line"><span class="leg-ico" aria-hidden="true">🚗</span><span class="leg-text"><b>10:30 出發・預留 2–3 小時</b></span><a class="go" href="https://www.google.com/maps/dir/?api=1&origin=%E5%BE%B7%E7%88%BE%E8%8A%99%E5%BF%AB%E6%8D%B7%E9%85%92%E5%BA%97%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF361%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80&travelmode=driving" target="_blank" rel="noopener noreferrer">導航 ↗</a></div></li>
+  <li class="stop">
+    <div class="stop-time">12:30–13:30</div>
+    <div class="stop-body">
+      <h4>預計抵達高雄左營</h4>
     </div>
   </li>
 </ol>
@@ -980,6 +1012,14 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
       <p>車停特約停車場：嘉義市政府南棟室內停車場（民樂街 141 號），走到飯店約 9 分鐘。退房取車前到櫃檯拿停車券。</p>
       <div class="route"><a href="tel:052162323">電話 (05)216-2323</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%94%BF%E5%BA%9C%E5%8D%97%E6%A3%9F%E5%AE%A4%E5%85%A7%E6%94%B6%E8%B2%BB%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">特約停車場 ↗</a><a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E6%B3%B0%E6%A1%94%E5%AD%90%E5%95%86%E6%97%85%20%E5%98%89%E7%BE%A9%E6%96%87%E5%8C%96%E5%BA%97" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>
     </div>
+    <div class="hotel" id="dereve">
+      <div class="dates">12/26–12/27・一晚（第四晚）</div>
+      <h3>德爾芙快捷酒店</h3>
+      <p>嘉義市西區仁愛路 361 號 5 樓</p>
+      <p>預計週六 17:00 入住，週日 11:00 前退房。早餐與停車是否包含在房價內，請以訂單為準。</p>
+      <p>地下機械車位有限，建議先向櫃檯確認車輛尺寸限制與收費。</p>
+      <div class="route"><a href="tel:052161899">電話 05-216-1899</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BE%B7%E7%88%BE%E8%8A%99%E5%BF%AB%E6%8D%B7%E9%85%92%E5%BA%97%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF361%E8%99%9F" target="_blank" rel="noopener noreferrer">飯店地圖 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF361%E8%99%9F%20%E9%99%84%E8%BF%91%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer">附近停車場 ↗</a><a href="https://www.taiwanstay.net.tw/TSA/web_page/TSA020200.jsp?hohi_id=4584" target="_blank" rel="noopener noreferrer">旅宿資料 ↗</a></div>
+    </div>
   </div>
 </section>
 
@@ -989,7 +1029,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
     <summary>主揪備忘：訂位確認清單與官方連結</summary>
     <div class="more-body">
       <div data-checklist="chiayi-alishan-2026-checklist-v3">
-        <div class="check-header"><span data-count>已完成 0 / 8</span><button class="reset" type="button" data-reset>重設清單</button></div>
+        <div class="check-header"><span data-count>已完成 0 / 9</span><button class="reset" type="button" data-reset>重設清單</button></div>
         <div class="progress"><i data-bar></i></div>
         <div class="checks">
           <label><input type="checkbox"><span>山明秀民宿：確認12/23約20:40入住安排（0903-128605）。</span></label>
@@ -1000,6 +1040,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
           <label><input type="checkbox"><span>12/18起更新山區七日預報；12/23查祝山清晨溫度、降雨及風速。</span></label>
           <label><input type="checkbox"><span>裝備：保暖外套、防滑鞋、雨具、飲水、行動電源、證件與常用藥品。</span></label>
           <label><input type="checkbox"><span>山區路況：台18線70.1K工程及觀日步道、棧道（一）改道。</span></label>
+          <label><input type="checkbox"><span>12/26 入住德爾芙快捷酒店，核對早餐方案、停車費和車位限制（05-216-1899）。</span></label>
         </div>
       </div>
       <p class="more-title" style="margin-top:20px">官方連結</p>
@@ -1044,7 +1085,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);f
 
 <footer>
   <div class="footer-title">山林見，嘉義見。</div>
-  <p>2026.12.23–12.26｜第三天賞櫻行程更新於 2026/12/22。照片來自各官方網站，不是旅行當天的即時景況。</p>
+  <p>2026.12.23–12.27｜第四晚住宿與返程更新於 2026/12/25。照片來自各官方網站，實際景況依當日為準。</p>
   <p><a href="../">← 回到旅行行程收藏</a></p>
 </footer>
 
